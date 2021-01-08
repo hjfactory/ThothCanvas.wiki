@@ -1,8 +1,11 @@
 **Architecture**
 
 
-* [Thoth Canvas](About Thoth Canvas)
+* [Thoth Canvas](wiki/About Thoth Canvas)
    * FMX
    * VCL
 
 **Documentation**
+
+[GitHub](http://github.com)
+[[About Thoth Canvas]]
