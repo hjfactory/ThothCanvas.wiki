@@ -1,1 +1,2 @@
-Welcome to the ThothCanvas wiki!
+# Welcome
+Welcome to the Thoth Canvas Wiki. 
