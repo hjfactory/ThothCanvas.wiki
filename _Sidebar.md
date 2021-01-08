@@ -1,6 +1,7 @@
 **Architecture**
 
-* Thoth Canvas
+
+* [Thoth Canvas](About Thoth Canvas)
    * FMX
    * VCL
 
