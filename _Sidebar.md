@@ -1,11 +1,6 @@
 **Architecture**
-
-
-* [Thoth Canvas](wiki/About Thoth Canvas)
-   * FMX
-   * VCL
+* [[Thoth Canvas]]
+   * [[FMX|FMX 기반 ThCanvas]]
+   * [[VCL|VCL 기반 ThCanvas]]
 
 **Documentation**
-
-[GitHub](http://github.com)
-[[About Thoth Canvas]]
